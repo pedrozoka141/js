@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos DOM</title>
+    <style>
+        body {
+            background-color: azure;
+        }
+
+        div#area {
+            font: inherit 20px;
+            background-color: brown;
+            color: azure;
+            width: 200px;
+            height: 200px;
+            line-height: 200px;
+            text-align: center;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div id="area"> <!-- onclick="clicar()" onmouseenter="entrar()" onmouseout="sair()" -->
+        Interaja
+    </div>
+
+    <script>
+        var area = window.document.getElementById('area')
+        area.addEventListener('click', clicar)
+        area.addEventListener('mouseenter', entrar)
+        area.addEventListener('mouseout', sair)
+        function clicar() {
+            area.innerText = 'Clicou!'
+            area.style.backgroundColor = 'blue'
+        }
+        function entrar() {
+             area.innerText = 'Entrou'
+             area.style.backgroundColor = 'green'
+        }
+        function sair() {
+            area.innerText = 'Saiu'
+            area.style.backgroundColor = 'red'
+        }
+
+    </script>
+</body>
+</html>

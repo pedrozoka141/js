@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio do Conversor de Moedas </title>
+    <style>
+        body {
+            background-color: orangered;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-direction: column; /* Empilha os itens (H1 em cima, div de botões embaixo) */
+            justify-content: center; /* Centraliza o grupo todo verticalmente */
+            align-items: center;     /* Centraliza o grupo todo horizontalmente */
+            height: 100vh;           /* Faz o body ter a altura da tela toda */
+            margin: 0;               /* Remove margens padrão */
+            gap: 10px;               /* Cria um espacinho entre os botões */
+        }
+        button {
+            background-color: khaki;
+            color: black;
+            border: 1px solid white;
+            padding: 10px 30px;
+            font-size: 1rem; /* Tamanho relativo ao padrão */
+        }
+        h1 {
+            /* O H1 já vai estar centralizado por causa do align-items do body */
+            margin-bottom: 20px; /* Dá um espaço entre o título e os botões */
+            position: absolute;  /* Gruda ele no topo da página */
+            top: 20px;           /* Altera o tanto que ele fica em cima */
+        }
+    </style>
+</head>
+<body>
+    <h1>Conversor R$ → US$</h1>
+    <button onclick="converter()">Converter</button>
+    <p>Clique no botão acima para iniciar</p>
+    <p class="resultado"></p>
+    <script>
+        var dolar_cotação = Number(window.prompt('Digite a cotação do dolar atual: '));
+        function converter() {
+            var real = Number(window.prompt('Quantos R$ você tem em sua carteira? '));
+            var conversão = real / dolar_cotação
+
+            let resultado = document.getElementsByClassName('resultado')[0];
+            resultado.innerHTML = `<h2>Convertendo</h2><br>
+            R$${real.toFixed(2)} equivalem a U$${conversão.toFixed(2)}`
+        }
+    </script>
+
+</body>
+</html>

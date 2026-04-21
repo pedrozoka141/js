@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de Clicks</title>
+    <style>
+        body {
+            font: 20px inherit;
+            align-items: center;
+            text-align: center;
+        }
+        button {
+            width: 150px;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Contador de Clicks</h1>
+    <button id="click" onclick="contar()">Click</button>
+    <button id="zerar" onclick="zerar()">Zerar</button>
+    <div id="res"></div>
+    <script>
+        var cont = 0;
+        
+        function contar() {
+            var msg = window.document.getElementById('res'); 
+            cont += 1;
+            msg.innerHTML = `<mark>${cont}</mark> clicks`;
+        }
+
+        function zerar() {
+            var msg = window.document.getElementById('res');
+            cont = 0;
+            msg.innerHTML = `Contagem zerada!`;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-bt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Brasilidade</title>
+</head>
+<body>
+    <h1>Sistema de Brasileirices</h1>
+    Nome do país: <input type="text" id="txtpais">
+    <input type="button" value="Verificar" onclick="verificar()">
+    
+    <div id="resultado"></div>
+
+    <script>
+        function verificar() {
+            var inputPais = window.document.getElementById('txtpais');
+            var res = window.document.getElementById('resultado');
+            var pais = inputPais.value.toLowerCase().trim(); // trim() remove espaços inuteis
+
+            res.innerHTML = '';
+
+            if (pais === 'brasil') {
+                res.innerHTML = '<p><strong>TMJ DEMAIS BRASILLL! 🇧🇷</strong></p>';
+                document.body.style.backgroundColor = 'yellow';
+            } else {
+                res.innerHTML = `<p>Tu é de ${pais}? Tu não é brasileiro, parceiro. 🖕</p>`;
+            }
+        }
+    </script>
+</body>
+</html>

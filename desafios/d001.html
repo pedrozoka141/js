@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio Mensagens</title>
+    <style>
+    body {
+        background-color: skyblue;
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        justify-content: center; /* Centraliza na horizontal */
+        align-items: center;     /* Centraliza na vertical */
+        height: 100vh;           /* Faz o body ter a altura da tela toda */
+        margin: 0;               /* Remove margens padrão */
+        gap: 10px;               /* Cria um espacinho entre os botões */
+    }
+    button {
+            background-color: burlywood;
+            color: black;
+            border: 1px solid white;
+            padding: 10px 30px;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="avisar(1)">botão 1</button>
+    <button onclick="avisar(2)">botão 2</button>
+    <button onclick="avisar(3)">botão 3</button>
+    <script>
+        function avisar(numero) {
+            window.alert(`Você apertou o botão ${numero}`)
+        }
+    </script>
+</body>
+</html>

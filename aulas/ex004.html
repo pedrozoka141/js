@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulando Strings e Números</title>
+    <style>
+        body {
+            background-color: brown;
+            color:antiquewhite;
+            font: normal 20pt arial;
+        }
+    </style>
+</head>
+<body>
+    <h1>Codiguin</h1>
+    <hr>
+    <script>
+        // Strings
+        var nome = window.prompt('Digite seu nome: ')
+        document.write(`olá, ${nome}. seu nome tem ${nome.length} letras <br>`)
+        document.write(`seu nome em maiusculas é: ${nome.toUpperCase()} <br>`)
+        document.write(`seu nome em minusculas é: ${nome.toLowerCase()} <br>`)
+
+        // Números
+        var n1 = Number(window.prompt('digite um número: '))
+        document.write(n1.toFixed(2))
+        document.write(n1.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'}))
+
+    </script>
+    <hr>
+</body>
+</html>
