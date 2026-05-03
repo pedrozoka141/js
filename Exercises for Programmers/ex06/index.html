@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de aposentadoria</title>
+    <script src="script.js"></script>
+</head>
+<body>
+    <form id="meuForm">
+        <div>
+            <label for="idade">Idade Atual:</label>
+            <input type="number" id="idade" placeholder="Ex: 25">
+        </div>
+        <div>
+            <label for="aposentadoria">Idade de Aposentadoria:</label>
+            <input type="number" id="aposentadoria" placeholder="Ex: 65">
+        </div>
+        <button type="button" onclick="calcular()">Calcular</button>
+    </form>
+    <div id="res"></div>
+</body>
+</html>
