@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de tinta</title>
+    <script src="script.js"></script>
+</head>
+<body>
+    <p>Cada galão de tinta pinta 350 pés quadrados</p>
+    <form id="meuForm">
+        <div>
+            <label for="largura">Largura da área (em pés):</label>
+            <input type="number" id="largura" placeholder="Ex: 200">
+        </div>
+        <div>
+            <label for="comprimento">Comprimento da área (em pés):</label>
+            <input type="number" id="comprimento" placeholder="Ex: 300">
+        </div>
+        <button type="button" onclick="calcular()">Calcular</button>
+    </form>
+    <div id="res"></div>
+</body>
+</html>
